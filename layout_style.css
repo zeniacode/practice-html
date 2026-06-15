@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:Arial, sans-serif;
+    background-color:blanchedalmond;
+    line-height:1.6;
+    margin: 0;
+}
+header {
+    text-align: center;
+    background-color: palegoldenrod;
+    color:black;
+    padding: 100px 50px;
+    
+}
+h1 {
+    font-size: 50px;
+}
+header p {
+    font-size: 20px;
+}
+.navbar {
+    display:flex; 
+    background-color:rgb(200, 197, 197);
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    position: sticky;
+    top: 0%;
+    width: 100%;
+}
+.navbar a {
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 15px;
+    margin: 10px;
+    text-decoration: none;
+}
+.navbar a:hover {
+    background-color: thistle;
+    color: black;
+}
+.container {
+    display:flex;
+    /* gap:20px; */
+}
+.sidebar {
+    flex:1;
+    background-color:thistle;
+    padding:20px;
+    border-radius:20px;
+    margin:20px;
+}
+.sidebar img {
+    width:100%;
+    max-width:250px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+.main {
+    flex:3;
+    margin:20px;
+}
+.Gallery{
+    gap: 10px;
+    padding: 20px;
+    border-radius: 40px;
+    margin: 20px 30px 30px 20px; 
+}
+.Gallery img{
+    display:block;
+    width:500%;
+    /* margin:10px 0; */
+}
+#Blog {
+    flex:70%;
+    background-color:aliceblue;
+    padding:50px; 
+    margin: 20px 50px 50px 20px;
+    
+}
+#Blog img {
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+    border:3px solid blueviolet;
+}
+.temple-section {
+    flex:30%;
+    background-color:lavenderblush;
+    padding:20px; 
+    text-align: center;
+    margin: 20px 50px 50px 20px;
+}
+.temple-section img {
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+    border:3px solid pink;
+}
+h2 {
+    text-align: center;
+    font-style: italic;
+}
+p {
+    font-size: 20px;
+}
+#h2 {
+    text-align: center;
+    font-style: italic;
+}
+footer {
+    display:flex;
+    background-color:rgb(200, 197, 197);
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    width: 100%;
+    font-size:larger;
+
+  
+}
+
